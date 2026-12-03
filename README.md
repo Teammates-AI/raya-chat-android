@@ -71,7 +71,7 @@ In your app module's **`build.gradle.kts`**:
 
 ```kotlin
 dependencies {
-    implementation("com.github.UktobAI.raya-chat-android:raya-chat-ui:0.1.2")
+    implementation("com.github.Teammates-AI.raya-chat-android:raya-chat-ui:0.1.2")
 }
 ```
 
@@ -81,13 +81,13 @@ This includes `raya-chat-core` automatically. You get all 3 packaged UI modes (W
 
 ```kotlin
 dependencies {
-    implementation("com.github.UktobAI.raya-chat-android:raya-chat-core:0.1.2")
+    implementation("com.github.Teammates-AI.raya-chat-android:raya-chat-core:0.1.2")
 }
 ```
 
 Smaller footprint (~500KB). You build your own UI. All state + actions available via Kotlin `StateFlow`.
 
-> Use the same version tag for both modules. Latest release: see [github.com/UktobAI/raya-chat-android/releases](https://github.com/UktobAI/raya-chat-android/releases).
+> Use the same version tag for both modules. Latest release: see [github.com/Teammates-AI/raya-chat-android/releases](https://github.com/Teammates-AI/raya-chat-android/releases). Existing `0.1.2` builds pinned to `com.github.UktobAI.raya-chat-android` remain compatible on JitPack.
 
 ### Permissions
 
