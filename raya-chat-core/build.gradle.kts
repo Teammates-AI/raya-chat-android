@@ -50,7 +50,7 @@ afterEvaluate {
         publications {
             create<MavenPublication>("release") {
                 from(components["release"])
-                groupId = "com.github.UktobAI"
+                groupId = "com.github.Teammates-AI"
                 artifactId = "raya-chat-core"
                 version = System.getenv("VERSION_NAME") ?: "0.1.2"
             }
