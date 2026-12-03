@@ -71,7 +71,7 @@ In your app module's **`build.gradle.kts`**:
 
 ```kotlin
 dependencies {
-    implementation("com.github.Teammates-AI.raya-chat-android:raya-chat-ui:0.1.2")
+    implementation("com.github.Teammates-AI.raya-chat-android:raya-chat-ui:0.1.3")
 }
 ```
 
@@ -81,7 +81,7 @@ This includes `raya-chat-core` automatically. You get all 3 packaged UI modes (W
 
 ```kotlin
 dependencies {
-    implementation("com.github.Teammates-AI.raya-chat-android:raya-chat-core:0.1.2")
+    implementation("com.github.Teammates-AI.raya-chat-android:raya-chat-core:0.1.3")
 }
 ```
 
